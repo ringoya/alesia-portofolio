@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Alesia Siringoringo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <p class="badge">Mahasiswa Informatika • Universitas Satya Terra Bhinneka</p>
+      <h1 id="pageTitle">Portofolio Alesia Siringoringo</h1>
+      <p class="intro">
+        Halo! Saya mahasiswa Informatika yang tertarik pada pengembangan aplikasi mobile,
+        antarmuka web responsif, dan pengolahan data terstruktur.
+      </p>
+      <div class="skills">
+        <span class="skill-tag">Flutter &amp; Dart</span>
+        <span class="skill-tag">HTML, CSS &amp; JavaScript</span>
+        <span class="skill-tag">MySQL &amp; Database</span>
+        <span class="skill-tag">UI/UX Wireframing</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-section">
+    <div class="section-header">
+      <h2>Karya &amp; Proyek</h2>
+      <div class="filter-group" role="group" aria-label="Filter kategori proyek">
+        <button class="filter-btn active" data-filter="semua">Semua</button>
+        <button class="filter-btn" data-filter="pemrograman">Pemrograman</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="desain">Desain</button>
+      </div>
+    </div>
+
+    <div id="projectList" class="project-grid">
+      <article class="project-card" data-category="pemrograman">
+        <span class="category-label">Pemrograman</span>
+        <h3>University Mobile App</h3>
+        <p>Aplikasi akademik berbasis Flutter dengan navigasi drawer, tab materi dan tugas, mode gelap, serta form edit profil.</p>
+      </article>
+
+      <article class="project-card" data-category="web">
+        <span class="category-label">Web</span>
+        <h3>Portal Jadwal &amp; Praktikum Kelas</h3>
+        <p>Halaman web statis responsif untuk menampilkan jadwal kuliah, pengumuman praktikum, dan tautan modul belajar.</p>
+      </article>
+
+      <article class="project-card" data-category="desain">
+        <span class="category-label">Desain</span>
+        <h3>Desain Sistem Dashboard Kampus</h3>
+        <p>Rancangan tata letak kartu informasi, tipografi, dan palet warna hijau sage yang konsisten untuk layar HP dan desktop.</p>
+      </article>
+
+      <article class="project-card" data-category="pemrograman">
+        <span class="category-label">Pemrograman</span>
+        <h3>Sistem Pencatatan Basis Data Mahasiswa</h3>
+        <p>Skema relasional dan kueri SQL untuk mengelola data mata kuliah, nilai tugas, dan rekap kehadiran mahasiswa.</p>
+      </article>
+    </div>
+
+    <section class="contact-section" aria-label="Informasi kontak">
+      <h2>Kontak</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span class="contact-label">WhatsApp</span>
+          <a href="https://wa.me/62895417080948" target="_blank" rel="noopener noreferrer">0895417080948</a>
+        </div>
+        <div class="contact-card">
+          <span class="contact-label">Instagram</span>
+          <a href="https://instagram.com/choingo09" target="_blank" rel="noopener noreferrer">@choingo09</a>
+        </div>
+        <div class="contact-card">
+          <span class="contact-label">Email</span>
+          <a href="mailto:alesiasiringoringo7@gmail.com">alesiasiringoringo7@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Dibuat dengan HTML, CSS, dan JavaScript • Dipublikasikan di Vercel</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
